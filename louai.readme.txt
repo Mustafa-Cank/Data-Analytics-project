@@ -1,0 +1,4 @@
+to run  vis:
+in python you need all libraries installed:
+pip install matplotlib pandas seaborn
+open .py file then run the code.

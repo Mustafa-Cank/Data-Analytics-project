@@ -1,0 +1,13 @@
+USEFUL LINKS:
+GEOPANDAS->
+[https://stackoverflow.com/questions/53233228/plot-latitude-longitude-from-csv-in-python-3-6]
+//Stack Overflow link detailing the process of representing longitude and latitude files from .csv onto a map using *geopandas* library
+
+PYTHON APP GUI ->
+[https://www.geeksforgeeks.org/create-first-gui-application-using-python-tkinter/]
+[https://www.youtube.com/watch?v=mop6g-c5HEY]
+//Some material to learn about GUIs in python, using the built in Tkinter library. Chosen due to its popularity and therefore large support in documentation and community.
+
+ANACONDA -->
+https://www.anaconda.com/
+Distribution of python containing majority of utilised libraries
